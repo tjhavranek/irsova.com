@@ -105,7 +105,7 @@ Zuzana Iršová Havránková je profesorkou ekonomie na Univerzitě Karlově v P
 - [Price Elasticity of Electricity Demand: A Meta-Analysis](https://meta-analysis.cz/electricity/). Peter Kudela, Tomas Havranek, Zuzana Irsova, Anna Kudelova, Vojtech Sikl. Status: Working paper.
 - [The Elasticity of Substitution between Native and Immigrant Labor: A Meta-Analysis](https://meta-analysis.cz/migrant/). Klara Kantova, Tomas Havranek, Zuzana Irsova, Jiri Schwarz. Journal of Economic Surveys. Status: Revise and resubmit.
 - [Trust, Rule of Law, and the Size Premium: Evidence from a Meta-Analysis](https://meta-analysis.cz/trust/). Jiri Schwarz, Tomas Havranek, Zuzana Irsova, Jiri Novak. Status: Working paper.
-- [Do Female Directors Raise ESG Ratings? A Meta-Analysis](https://meta-analysis.cz/esg/). Karolina Hozova, Tomas Havranek, Zuzana Irsova. Status: Working paper.
+- [Do Female Directors Raise ESG Ratings? A Meta-Analysis](https://meta-analysis.cz/esg/). Karolina Hozova, Tomas Havranek, Zuzana Irsova. Journal of Economic Surveys. Status: Revise and resubmit.
 - [What Matters in Explaining the Variation in Hedge Fund Performance?](https://meta-analysis.cz/alphas/). Fan Yang, Tomas Havranek, Zuzana Irsova, Jiri Novak. International Review of Economics and Finance. Status: Revise and resubmit.
 
 ## Research use
